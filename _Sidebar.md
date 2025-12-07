@@ -23,6 +23,7 @@
 - [Startup-Methods](Startup-Methods)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 - [Debugging](Debugging)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 - [Package Building](Package-Building)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
+- [Adding a `custom_main.js`](Custom_main)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 
 <img src="wiki/API-Reference.svg" width="80%" valign="middle" />
 
