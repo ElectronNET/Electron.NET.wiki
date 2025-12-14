@@ -9,6 +9,7 @@
 
 - [What's new?](What's-New)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 - [Migration Guide](Migration-Guide)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
+- [Migration Checks](Migration-Checks)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 - [Advanced Migration](Advanced-Migration-Topics)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 
 <img src="wiki/Getting-Started.svg" width="80%" valign="middle" />
