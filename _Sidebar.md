@@ -15,6 +15,7 @@
 <img src="wiki/Getting-Started.svg" width="80%" valign="middle" />
 
 - [System Requirements](System-Requirements)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
+- [Project Templates](Templates)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 - [With ASP.Net](ASP.Net)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 - [With a Console App](Console-App)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 
