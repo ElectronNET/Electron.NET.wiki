@@ -27,6 +27,7 @@
 - [Package Building](Package-Building)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 - [Secure Communication](Secure-Communication)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 - [Adding a `custom_main.js`](Custom_main)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
+- [File Paths (File Drop)](File-Drop)<img src="wiki/trans.png" width="2" height="22" valign="bottom">
 
 <img src="wiki/API-Reference.svg" width="80%" valign="middle" />
 
